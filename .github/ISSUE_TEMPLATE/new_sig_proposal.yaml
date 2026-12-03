@@ -71,20 +71,20 @@ body:
       required: true
 
   - type: input
-    id: lead_1
+    id: lead_2
     attributes:
       label: SIG Lead 2
       description: Each NNF SIG has two leads. Enter the second lead's name, organization affiliation, GitHub handle (optional) and LFX account (optional)
       placeholder: e.g., Theresa Just, Freelancer, thes,thesjust
     validations:
       required: true
-      
+
   - type: input
     id: primary-communication-channel
     attributes:
       label: Primary Communication Channel
       description: What is your primary communication channel? Note: If it does not exist yet state your preferred option.
-      placeholder: "<LinkToZulipChannel>
+      placeholder: "<LinkToZulipChannel>"
     validations:
       required: true
 
