@@ -21,13 +21,14 @@ body:
     id: parent_committee
     attributes:
       label: Parent Committee
-      description: Select the parent committee you propose oversees the SIG. Note: The actual parent committee may change if it turns out another parent committee fits more to the SIGs scope.
+      description: "Select the parent committee you propose oversees the SIG. Note: The actual parent committee may change if it turns out another parent committee fits more to the SIG's scope."
       options:
         - Technical Advisory Council
         - Outreach Committee
         - Governing Board
     validations:
       required: true
+
 
   - type: textarea
     id: purpose
