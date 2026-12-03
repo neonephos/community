@@ -84,16 +84,17 @@ body:
     id: primary-communication-channel
     attributes:
       label: Primary Communication Channel
-      description: What is your primary communication channel? Note: If it does not exist yet state your preferred option.
+      description: "What is your primary communication channel? Note: If it does not exist yet state your preferred option."
       placeholder: "<LinkToZulipChannel>"
     validations:
       required: true
+
 
   - type: input
     id: other-communication-channels
     attributes:
       label: Other Communication Channels
-      description: What other communication channels do you have or intend to create?
+      description: "What other communication channels do you have or intend to create?"
       placeholder: "<LinkToDiscordChannel>"
     validations:
       required: false
