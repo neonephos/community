@@ -1,0 +1,110 @@
+name: Propose a new Special Interest Group (SIG)
+description: Fill out this issue template to request a new Special Interest Group (SIG) of the NeoNephos Foundation.
+title: "[SIG Proposal]: <SIG Name>"
+labels: ["sig-proposal"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please fill out all required fields below to register or propose a new Special Interest Group (SIG). Ensure your inputs follow the specified formatting rules so they can be validated against the NeoNephos SIG schemas.
+
+  - type: input
+    id: name
+    attributes:
+      label: SIG Name
+      description: The official, human-readable name of the SIG. For example, Events.
+      placeholder: e.g., Events
+    validations:
+      required: true
+
+  - type: dropdown
+    id: parent_committee
+    attributes:
+      label: Parent Committee
+      description: "Select the parent committee you propose oversees the SIG. Note: The actual parent committee may change if it turns out another parent committee fits more to the SIG's scope."
+      options:
+        - Technical Advisory Council
+        - Outreach Committee
+        - Governing Board
+    validations:
+      required: true
+
+
+  - type: textarea
+    id: purpose
+    attributes:
+      label: Purpose
+      description: Describe the core mission and goals of this SIG.
+    validations:
+      required: true
+
+  - type: textarea
+    id: in_scope
+    attributes:
+      label: In Scope
+      description: Define the specific topics, projects, and responsibilities that fall within this SIG's charter.
+    validations:
+      required: true
+
+  - type: textarea
+    id: out_of_scope
+    attributes:
+      label: Out of Scope
+      description: Explicitly define adjacent areas or responsibilities that this SIG will NOT cover.
+    validations:
+      required: true
+
+  - type: textarea
+    id: deliverables
+    attributes:
+      label: Deliverables
+      description: List the expected outputs, artifacts, specifications, or codebases this SIG will produce.
+    validations:
+      required: true
+
+  - type: input
+    id: lead_1
+    attributes:
+      label: SIG Lead 1
+      description: Each NNF SIG has two leads. Enter the first lead's name, organization affiliation, GitHub handle (optional) and LFX account (optional)
+      placeholder: e.g., James May, Company 1, jamesmay,jamesmay
+    validations:
+      required: true
+
+  - type: input
+    id: lead_2
+    attributes:
+      label: SIG Lead 2
+      description: Each NNF SIG has two leads. Enter the second lead's name, organization affiliation, GitHub handle (optional) and LFX account (optional)
+      placeholder: e.g., Theresa Just, Freelancer, thes,thesjust
+    validations:
+      required: true
+
+  - type: input
+    id: primary-communication-channel
+    attributes:
+      label: Primary Communication Channel Type
+      description: "What is your primary communication type? Note: If it does not exist yet state your preferred option."
+      placeholder: "Zulip"
+    validations:
+      required: false
+
+
+  - type: input
+    id: other-communication-channels
+    attributes:
+      label: Other Communication Channel Types
+      description: "What other communication channels do you have or intend to create?"
+      placeholder: "<LinkToDiscordChannel>"
+    validations:
+      required: false
+
+  - type: textarea
+    id: repositories
+    attributes:
+      label: Repositories
+      description: |
+        List existing or intended repositories related to your SIG.
+      placeholder: "sig-mysig"
+    validations:
+      required: false
