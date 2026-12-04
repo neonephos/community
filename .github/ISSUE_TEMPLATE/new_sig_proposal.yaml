@@ -83,11 +83,11 @@ body:
   - type: input
     id: primary-communication-channel
     attributes:
-      label: Primary Communication Channel
-      description: "What is your primary communication channel? Note: If it does not exist yet state your preferred option."
-      placeholder: "<LinkToZulipChannel>"
+      label: Primary Communication Channel Type
+      description: "What is your primary communication type? Note: If it does not exist yet state your preferred option."
+      placeholder: "Zulip"
     validations:
-      required: true
+      required: false
 
 
   - type: input
