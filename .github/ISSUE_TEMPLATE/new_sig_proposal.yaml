@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Please fill out all required fields below to register or propose a new Special Interest Group (SIG). Ensure your inputs follow the specified formatting rules so they can be validated against the NeoNephos SIG schemas.
+        Please fill out all required fields below to propose a new Special Interest Group (SIG). 
 
   - type: input
     id: name
